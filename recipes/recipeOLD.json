@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "name": "Bò xào hành tây",
+    "ingredients": ["beef", "onion"],
+    "cook_time": "15 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 2,
+    "name": "Bò xào cà chua",
+    "ingredients": ["beef", "tomato"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 3,
+    "name": "Bò xào ớt chuông",
+    "ingredients": ["beef", "bell_pepper", "onion"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 4,
+    "name": "Bò xào gừng",
+    "ingredients": ["beef", "ginger"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 5,
+    "name": "Bò xào khoai tây",
+    "ingredients": ["beef", "potato"],
+    "cook_time": "25 phút",
+    "difficulty": "Trung bình"
+  },
+  {
+    "id": 6,
+    "name": "Bò xào bắp cải",
+    "ingredients": ["beef", "cabbage"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 7,
+    "name": "Bò xào súp lơ",
+    "ingredients": ["beef", "cauliflower"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 8,
+    "name": "Salad bò",
+    "ingredients": ["beef", "tomato", "cucumber"],
+    "cook_time": "15 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 9,
+    "name": "Thịt heo xào hành tây",
+    "ingredients": ["pork", "onion"],
+    "cook_time": "15 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 10,
+    "name": "Thịt heo xào cà chua",
+    "ingredients": ["pork", "tomato"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 11,
+    "name": "Thịt heo xào bắp cải",
+    "ingredients": ["pork", "cabbage"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 12,
+    "name": "Thịt heo xào cà rốt",
+    "ingredients": ["pork", "carrot"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 13,
+    "name": "Thịt heo xào khoai tây",
+    "ingredients": ["pork", "potato"],
+    "cook_time": "25 phút",
+    "difficulty": "Trung bình"
+  },
+  {
+    "id": 14,
+    "name": "Thịt heo xào gừng",
+    "ingredients": ["pork", "ginger"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 15,
+    "name": "Thịt heo xào ớt chuông",
+    "ingredients": ["pork", "bell_pepper"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 16,
+    "name": "Gà xào gừng",
+    "ingredients": ["chicken", "ginger"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 17,
+    "name": "Gà xào hành tây",
+    "ingredients": ["chicken", "onion"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 18,
+    "name": "Gà xào cà rốt",
+    "ingredients": ["chicken", "carrot"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 19,
+    "name": "Gà xào súp lơ",
+    "ingredients": ["chicken", "cauliflower"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 20,
+    "name": "Gà xào ớt chuông",
+    "ingredients": ["chicken", "bell_pepper"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 21,
+    "name": "Gà sốt cà chua",
+    "ingredients": ["chicken", "tomato"],
+    "cook_time": "25 phút",
+    "difficulty": "Trung bình"
+  },
+  {
+    "id": 22,
+    "name": "Cá sốt cà chua",
+    "ingredients": ["fish", "tomato"],
+    "cook_time": "25 phút",
+    "difficulty": "Trung bình"
+  },
+  {
+    "id": 23,
+    "name": "Cá hấp gừng",
+    "ingredients": ["fish", "ginger"],
+    "cook_time": "25 phút",
+    "difficulty": "Trung bình"
+  },
+  {
+    "id": 24,
+    "name": "Cá chiên",
+    "ingredients": ["fish"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 25,
+    "name": "Cá nướng chanh",
+    "ingredients": ["fish", "lemon"],
+    "cook_time": "30 phút",
+    "difficulty": "Trung bình"
+  },
+  {
+    "id": 26,
+    "name": "Tôm rang tỏi",
+    "ingredients": ["shrimp", "garlic"],
+    "cook_time": "15 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 27,
+    "name": "Tôm xào hành tây",
+    "ingredients": ["shrimp", "onion"],
+    "cook_time": "15 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 28,
+    "name": "Tôm xào cà chua",
+    "ingredients": ["shrimp", "tomato"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 29,
+    "name": "Tôm xào súp lơ",
+    "ingredients": ["shrimp", "cauliflower"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 30,
+    "name": "Tôm hấp gừng",
+    "ingredients": ["shrimp", "ginger"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 31,
+    "name": "Trứng chiên cà chua",
+    "ingredients": ["egg", "tomato"],
+    "cook_time": "10 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 32,
+    "name": "Trứng chiên hành",
+    "ingredients": ["egg", "onion"],
+    "cook_time": "10 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 33,
+    "name": "Trứng cuộn",
+    "ingredients": ["egg"],
+    "cook_time": "10 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 34,
+    "name": "Trứng xào cà rốt",
+    "ingredients": ["egg", "carrot"],
+    "cook_time": "15 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 35,
+    "name": "Đậu phụ sốt cà chua",
+    "ingredients": ["tofu", "tomato"],
+    "cook_time": "15 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 36,
+    "name": "Đậu phụ chiên",
+    "ingredients": ["tofu"],
+    "cook_time": "10 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 37,
+    "name": "Đậu phụ xào bắp cải",
+    "ingredients": ["tofu", "cabbage"],
+    "cook_time": "15 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 38,
+    "name": "Đậu phụ xào cà rốt",
+    "ingredients": ["tofu", "carrot"],
+    "cook_time": "15 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 39,
+    "name": "Đậu phụ xào hành tây",
+    "ingredients": ["tofu", "onion"],
+    "cook_time": "15 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 40,
+    "name": "Salad rau củ",
+    "ingredients": ["tomato", "cucumber", "carrot"],
+    "cook_time": "10 phút",
+    "difficulty": "Dễ"
+  }
+]

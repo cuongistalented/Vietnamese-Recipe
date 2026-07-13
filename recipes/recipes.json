@@ -1,0 +1,248 @@
+[
+  {
+    "id": 1,
+    "name": "Bò xào hành tây",
+    "required_ingredients": ["beef", "onion"],
+    "optional_ingredients": ["garlic", "ginger"],
+    "cook_time": "15 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 2,
+    "name": "Bò xào cà chua",
+    "required_ingredients": ["beef", "tomato"],
+    "optional_ingredients": ["garlic", "onion"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 3,
+    "name": "Bò lúc lắc",
+    "required_ingredients": ["beef", "bell_pepper", "onion"],
+    "optional_ingredients": ["garlic"],
+    "cook_time": "25 phút",
+    "difficulty": "Trung bình"
+  },
+  {
+    "id": 4,
+    "name": "Bò xào súp lơ",
+    "required_ingredients": ["beef", "cauliflower"],
+    "optional_ingredients": ["garlic"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 5,
+    "name": "Bò xào bắp cải",
+    "required_ingredients": ["beef", "cabbage"],
+    "optional_ingredients": ["garlic"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+
+  {
+    "id": 6,
+    "name": "Thịt heo xào hành tây",
+    "required_ingredients": ["pork", "onion"],
+    "optional_ingredients": ["garlic"],
+    "cook_time": "15 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 7,
+    "name": "Thịt heo xào cà chua",
+    "required_ingredients": ["pork", "tomato"],
+    "optional_ingredients": ["garlic"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 8,
+    "name": "Thịt heo xào bắp cải",
+    "required_ingredients": ["pork", "cabbage"],
+    "optional_ingredients": ["garlic"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 9,
+    "name": "Thịt heo xào cà rốt",
+    "required_ingredients": ["pork", "carrot"],
+    "optional_ingredients": ["garlic"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 10,
+    "name": "Thịt heo xào khoai tây",
+    "required_ingredients": ["pork", "potato"],
+    "optional_ingredients": ["garlic"],
+    "cook_time": "25 phút",
+    "difficulty": "Trung bình"
+  },
+
+  {
+    "id": 11,
+    "name": "Gà xào gừng",
+    "required_ingredients": ["chicken", "ginger"],
+    "optional_ingredients": ["garlic"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 12,
+    "name": "Gà xào hành tây",
+    "required_ingredients": ["chicken", "onion"],
+    "optional_ingredients": ["garlic"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 13,
+    "name": "Gà xào ớt chuông",
+    "required_ingredients": ["chicken", "bell_pepper"],
+    "optional_ingredients": ["garlic"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 14,
+    "name": "Gà sốt cà chua",
+    "required_ingredients": ["chicken", "tomato"],
+    "optional_ingredients": ["garlic"],
+    "cook_time": "25 phút",
+    "difficulty": "Trung bình"
+  },
+  {
+    "id": 15,
+    "name": "Gà xào súp lơ",
+    "required_ingredients": ["chicken", "cauliflower"],
+    "optional_ingredients": ["garlic"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+
+  {
+    "id": 16,
+    "name": "Cá chiên",
+    "required_ingredients": ["fish"],
+    "optional_ingredients": ["lemon"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 17,
+    "name": "Cá hấp gừng",
+    "required_ingredients": ["fish", "ginger"],
+    "optional_ingredients": ["onion"],
+    "cook_time": "25 phút",
+    "difficulty": "Trung bình"
+  },
+  {
+    "id": 18,
+    "name": "Cá sốt cà chua",
+    "required_ingredients": ["fish", "tomato"],
+    "optional_ingredients": ["garlic"],
+    "cook_time": "25 phút",
+    "difficulty": "Trung bình"
+  },
+  {
+    "id": 19,
+    "name": "Cá nướng chanh",
+    "required_ingredients": ["fish", "lemon"],
+    "optional_ingredients": ["garlic"],
+    "cook_time": "30 phút",
+    "difficulty": "Trung bình"
+  },
+
+  {
+    "id": 20,
+    "name": "Tôm rang tỏi",
+    "required_ingredients": ["shrimp", "garlic"],
+    "optional_ingredients": ["small_pepper"],
+    "cook_time": "15 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 21,
+    "name": "Tôm hấp gừng",
+    "required_ingredients": ["shrimp", "ginger"],
+    "optional_ingredients": ["onion"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 22,
+    "name": "Tôm xào hành tây",
+    "required_ingredients": ["shrimp", "onion"],
+    "optional_ingredients": ["garlic"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 23,
+    "name": "Tôm xào súp lơ",
+    "required_ingredients": ["shrimp", "cauliflower"],
+    "optional_ingredients": ["garlic"],
+    "cook_time": "20 phút",
+    "difficulty": "Dễ"
+  },
+
+  {
+    "id": 24,
+    "name": "Trứng chiên",
+    "required_ingredients": ["egg"],
+    "optional_ingredients": ["onion"],
+    "cook_time": "10 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 25,
+    "name": "Trứng chiên cà chua",
+    "required_ingredients": ["egg", "tomato"],
+    "optional_ingredients": ["onion"],
+    "cook_time": "10 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 26,
+    "name": "Trứng xào cà rốt",
+    "required_ingredients": ["egg", "carrot"],
+    "optional_ingredients": ["onion"],
+    "cook_time": "15 phút",
+    "difficulty": "Dễ"
+  },
+
+  {
+    "id": 27,
+    "name": "Đậu phụ chiên",
+    "required_ingredients": ["tofu"],
+    "optional_ingredients": [],
+    "cook_time": "10 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 28,
+    "name": "Đậu phụ sốt cà chua",
+    "required_ingredients": ["tofu", "tomato"],
+    "optional_ingredients": ["garlic"],
+    "cook_time": "15 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 29,
+    "name": "Đậu phụ xào bắp cải",
+    "required_ingredients": ["tofu", "cabbage"],
+    "optional_ingredients": ["garlic"],
+    "cook_time": "15 phút",
+    "difficulty": "Dễ"
+  },
+  {
+    "id": 30,
+    "name": "Đậu phụ xào hành tây",
+    "required_ingredients": ["tofu", "onion"],
+    "optional_ingredients": ["garlic"],
+    "cook_time": "15 phút",
+    "difficulty": "Dễ"
+  }
+]
